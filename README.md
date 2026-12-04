@@ -120,7 +120,7 @@ Dynamic Profile; symlink it into iTerm, then pick "Default (dotfiles)" as the de
 ln -s ~/projects/dotfiles/iterm/profile.json ~/Library/Application\ Support/iTerm2/DynamicProfiles/profile.json
 ```
 
-## Chrome keys (Cmd+Right/Left = next/prev tab, Cmd+Down/Up = page down/up)
+## Chrome keys (Cmd+Shift+Right/Left = next/prev tab, Cmd+Down/Up = page down/up)
 Chrome -> `chrome://extensions` -> enable Developer mode -> Load unpacked -> pick `chrome-tab-keys/`.
 Check/change keys at `chrome://extensions/shortcuts`. Suggested keys only apply on first install, so after changing
 `manifest.json` keys, Remove the extension and Load unpacked again.

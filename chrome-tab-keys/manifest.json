@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Tab keys (Cmd+Arrows)",
   "version": "1.1",
-  "description": "Cmd+Right = next tab, Cmd+Left = previous tab, Cmd+Down/Up = page down/up.",
+  "description": "Cmd+Shift+Right = next tab, Cmd+Shift+Left = previous tab, Cmd+Down/Up = page down/up.",
   "permissions": [
     "tabs",
     "scripting",
@@ -14,13 +14,13 @@
   "commands": {
     "next-tab": {
       "suggested_key": {
-        "mac": "Command+Right"
+        "mac": "Command+Shift+Right"
       },
       "description": "Switch to the next tab"
     },
     "prev-tab": {
       "suggested_key": {
-        "mac": "Command+Left"
+        "mac": "Command+Shift+Left"
       },
       "description": "Switch to the previous tab"
     },
