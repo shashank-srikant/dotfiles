@@ -509,25 +509,11 @@
         "telnet"
       ],
       "Keyboard Map": {
-        "0xf702-0x300000-0x7b-0x1": {
+        "0x6c-0x100000-0x25-0x1": {
           "Version": 2,
           "Apply Mode": 0,
           "Action": 11,
-          "Text": "0x01",
-          "Escaping": 2
-        },
-        "0xf703-0x300000-0x7c-0x1": {
-          "Version": 2,
-          "Apply Mode": 0,
-          "Action": 11,
-          "Text": "0x05",
-          "Escaping": 2
-        },
-        "0x77-0x100000-0xd-0x1": {
-          "Version": 2,
-          "Apply Mode": 1,
-          "Action": 11,
-          "Text": "0x17",
+          "Text": "0x0c",
           "Escaping": 2
         },
         "0xf700-0x300000-0x7e-0x1": {
@@ -537,11 +523,32 @@
           "Text": "",
           "Escaping": 2
         },
-        "0x6c-0x100000-0x25-0x1": {
+        "0xf703-0x300000-0x7c-0x1": {
           "Version": 2,
           "Apply Mode": 0,
           "Action": 11,
-          "Text": "0x0c",
+          "Text": "0x05",
+          "Escaping": 2
+        },
+        "0xf702-0x300000-0x7b-0x1": {
+          "Version": 2,
+          "Apply Mode": 0,
+          "Action": 11,
+          "Text": "0x01",
+          "Escaping": 2
+        },
+        "0x62-0x100000-0xb-0x1": {
+          "Version": 2,
+          "Apply Mode": 0,
+          "Action": 11,
+          "Text": "0x02",
+          "Escaping": 2
+        },
+        "0x77-0x100000-0xd-0x1": {
+          "Version": 2,
+          "Apply Mode": 1,
+          "Action": 11,
+          "Text": "0x17",
           "Escaping": 2
         },
         "0xf701-0x300000-0x7d-0x1": {
