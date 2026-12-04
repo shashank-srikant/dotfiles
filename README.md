@@ -112,3 +112,10 @@ https://massgrave.dev/
 2. Search for "App passwords" in the search bar. Do not hit enter -- just type the phrase and find the right option in the drop-down prompted by gmail. The option for 'app passwords' is sadly not listed in the Security tab.
 3. For App passwords to be applicable, you'll need to first enable 2-FA.
 4. Copy one-time app password and paste it in the host Gmail's settings -> Accounts and settings -> Send mail as -> Add another email ID.
+
+## iTerm profile (font, colors, key bindings: Cmd+Up/Down = prev/next tab, Cmd+Left/Right = line start/end, Cmd+L, Cmd+W)
+Dynamic Profile; symlink it into iTerm, then pick "Default (dotfiles)" as the default profile
+(Settings -> Profiles -> Other Actions -> Set as Default).
+```
+ln -s ~/projects/dotfiles/iterm/profile.json ~/Library/Application\ Support/iTerm2/DynamicProfiles/profile.json
+```
